@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projects — Shreyas Bodkhe</title>
+  <meta name="description" content="Projects by Shreyas Bodkhe — Frontend and Data Development portfolio.">
+  <link href="about.html" rel="about">
+  <link href="skill.html" rel="skill">
+  <link href="project.html" rel="project">
+  <link href="certificate.html" rel="certificate">
+  <link href="internship.html" rel="internship">
+  <link href="contact.html" rel="contact">
+  <link href="style.css" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+      margin-top: 20px;
+    }
+    .project {
+      background: var(--card);
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--glass);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+    .project:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 25px rgba(0,208,217,0.2);
+    }
+    .project img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      display: block;
+      border-bottom: 1px solid var(--glass);
+    }
+    .project-content {
+      padding: 16px;
+    }
+    .project-content h4 {
+      color: var(--accent);
+      margin: 0 0 6px 0;
+      font-size: 17px;
+    }
+    .project-content p {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.5;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+
+    <!-- HEADER -->
+    <header>
+      <div class="brand">
+        <div class="logo">SB</div>
+        <div>
+          <h1>Shreyas Bodkhe</h1>
+          <div style="font-size:13px;color:var(--muted)">Frontend & Data Developer — BCS & B.Sc Data Science</div>
+        </div>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skill.html">Skills</a>
+        <a href="project.html" style="color:var(--accent)">Projects</a>
+        <a href="certificate.html">Certificates</a>
+        <a href="internship.html">Internships</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <!-- PROJECTS SECTION -->
+    <main>
+      <section class="card fade-up">
+        <h2 style="color:var(--accent)">🚀 My Projects</h2>
+        <p style="margin-top:8px;color:var(--muted);font-size:15px;">
+          Here are some of my favorite projects — built using modern web and data technologies.
+        </p>
+
+        <div class="projects-grid">
+
+          <!-- Amazon Clone -->
+          <div class="project fade-up">
+            <img src="4.jpg" alt="Amazon Clone Project">
+            <div class="project-content">
+              <h4>Amazon Clone</h4>
+              <p>A responsive e-commerce user interface built using <b>HTML</b>, <b>CSS</b>, and <b>JavaScript</b>.  
+              Includes product cards, navbar, and shopping cart layout.</p>
+              <a class="btn btn-primary" href="https://github.com/shreyasbodkhe/amazon-clone" target="_blank" rel="noopener">View on GitHub</a>
+            </div>
+          </div>
+
+          <!-- ARVR Cinema -->
+          <div class="project fade-up">
+            <img src="5.jpg" alt="ARVR Cinema Project">
+            <div class="project-content">
+              <h4>ARVR Cinema</h4>
+              <p>A college project — an online movie booking system with seat selection and booking flow design.  
+              Built with <b>HTML</b>, <b>CSS</b>, and <b>JavaScript</b>.</p>
+              <a class="btn btn-primary" href="https://github.com/shreyasbodkhe/arvr-cinema" target="_blank" rel="noopener">Repository</a>
+            </div>
+          </div>
+
+          <!-- Data Visualization -->
+          <div class="project fade-up">
+            <img src="6.jpg" alt="Data Visualization Project">
+            <div class="project-content">
+              <h4>Data Visualization</h4>
+              <p>Python-based data analytics project using <b>Pandas</b> and <b>Matplotlib</b> to visualize real-world data insights.</p>
+              <a class="btn btn-primary" href="https://github.com/shreyasbodkhe/data-visualization" target="_blank" rel="noopener">View Notebook</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      © 2025 Shreyas Bodkhe — Built with ❤️ using HTML & CSS
+    </footer>
+  </div>
+
+  <script>
+    // Fade-up animation for each project card
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.fade-up').forEach((el, i) => {
+        el.style.animation = 'fadeUp 0.8s ease forwards';
+        el.style.animationDelay = (i * 0.1) + 's';
+      });
+    });
+  </script>
+</body>
+</html>

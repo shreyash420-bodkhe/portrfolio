@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Certificates — Shreyas Bodkhe</title>
+  <meta name="description" content="Certificates of Shreyas Bodkhe — Frontend & Data Developer.">
+  <link href="about.html" rel="about">
+  <link href="skill.html" rel="skill">
+  <link href="project.html" rel="project">
+  <link href="certificate.html" rel="certificate">
+  <link href="internship.html" rel="internship">
+  <link href="contact.html" rel="contact">
+  <link href="style.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-top: 20px;
+    }
+    .card-item {
+      background: var(--card);
+      border-radius: 14px;
+      border: 1px solid var(--glass);
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+    .card-item:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 25px rgba(0,208,217,0.25);
+    }
+    .card-item img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-bottom: 1px solid var(--glass);
+    }
+    .card-item h4 {
+      color: var(--accent);
+      font-size: 16px;
+      margin: 10px 12px 4px;
+    }
+    .card-item p {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0 12px 12px;
+    }
+
+    /* Modal */
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.85);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .25s ease;
+    }
+    .modal.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .modal-content {
+      background: #061017;
+      border-radius: 12px;
+      padding: 18px;
+      max-width: 900px;
+      width: 90%;
+      text-align: center;
+      border: 1px solid var(--glass);
+    }
+    .modal-content img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+    .modal-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .modal-buttons button {
+      padding: 8px 14px;
+      border: none;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .close-btn {
+      background: var(--accent-2);
+      color: #fff;
+    }
+    .download-btn {
+      background: var(--accent);
+      color: #000;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+
+    <!-- HEADER -->
+    <header>
+      <div class="brand">
+        <div class="logo">SB</div>
+        <div>
+          <h1>Shreyas Bodkhe</h1>
+          <div style="font-size:13px;color:var(--muted)">Frontend & Data Developer — BCS & B.Sc Data Science</div>
+        </div>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skill.html">Skills</a>
+        <a href="project.html">Projects</a>
+        <a href="certificate.html" style="color:var(--accent)">Certificates</a>
+        <a href="internship.html">Internships</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <!-- CERTIFICATES SECTION -->
+    <main>
+      <section class="card fade-up">
+        <h2 style="color:var(--accent)">🎓 My Certificates</h2>
+        <p style="margin-top:8px;color:var(--muted);font-size:15px;">
+          Here are some of my verified certifications and achievements in web and data development.
+        </p>
+
+        <div class="gallery fade-up delay-1">
+          <div class="card-item" data-img="7.jpg" data-title="GenAI Data Analytics — Tata Forage">
+            <img src="genaltata.jpg" alt="Tata Forage Certificate">
+            <h4>GenAI Data Analytics</h4>
+            <p>Forage / Tata — 2025</p>
+          </div>
+
+          <div class="card-item" data-img="8.jpg" data-title="Web Development Certificate">
+            <img src="4.jpg" alt="Web Development Certificate">
+            <h4>Web Development</h4>
+            <p>Certified in Front-End Design</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      © 2025 Shreyas Bodkhe — All Rights Reserved
+    </footer>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal" id="certModal">
+    <div class="modal-content">
+      <img src="" id="modalImg" alt="Certificate Preview">
+      <div class="modal-buttons">
+        <button class="download-btn" id="downloadBtn">Download</button>
+        <button class="close-btn" id="closeBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById('certModal');
+    const modalImg = document.getElementById('modalImg');
+    const downloadBtn = document.getElementById('downloadBtn');
+    const closeBtn = document.getElementById('closeBtn');
+
+    document.querySelectorAll('.card-item').forEach(card => {
+      card.addEventListener('click', () => {
+        const imgSrc = card.dataset.img;
+        const title = card.dataset.title;
+        modalImg.src = imgSrc;
+        modal.classList.add('open');
+        downloadBtn.onclick = () => {
+          const a = document.createElement('a');
+          a.href = imgSrc;
+          a.download = title || 'certificate.jpg';
+          a.click();
+        };
+      });
+    });
+
+    closeBtn.onclick = () => modal.classList.remove('open');
+    modal.addEventListener('click', e => { if (e.target === modal) modal.classList.remove('open'); });
+  </script>
+</body>
+</html>

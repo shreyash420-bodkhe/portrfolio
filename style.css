@@ -1,0 +1,170 @@
+/* ===============================
+   SHREYAS BODKHE — PORTFOLIO STYLE
+   =============================== */
+
+:root {
+  --bg: #071017;
+  --card: #0f171b;
+  --muted: #9aa6b2;
+  --accent: #00d0d9;
+  --accent-2: #6c5ce7;
+  --glass: rgba(255,255,255,0.04);
+  --radius: 14px;
+  --maxw: 1100px;
+  --glass-2: rgba(255,255,255,0.02);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #071017 0%, #06111a 60%);
+  color: #e9f5f7;
+  -webkit-font-smoothing: antialiased;
+  display: flex;
+  justify-content: center;
+  padding: 28px 18px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+}
+
+/* ===== HEADER / NAVBAR ===== */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+  gap: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  color: #001;
+  font-size: 20px;
+  box-shadow: 0 6px 22px rgba(108, 92, 231, 0.14), inset 0 -6px 14px rgba(0,0,0,0.25);
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all .22s;
+}
+
+nav a:hover {
+  color: #fff;
+  background: rgba(255,255,255,0.06);
+  transform: translateY(-3px);
+}
+
+/* ===== COMMON CARD STYLE ===== */
+.card {
+  background: linear-gradient(180deg, var(--card), #0b1316);
+  padding: 26px;
+  border-radius: var(--radius);
+  border: 1px solid var(--glass);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all .18s;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  color: #001;
+  box-shadow: 0 8px 18px rgba(0,208,217,0.12);
+}
+
+.btn-ghost {
+  border: 1px solid rgba(255,255,255,0.06);
+  color: var(--muted);
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+}
+
+/* ===== SECTION TITLES ===== */
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.section-title h3 {
+  color: var(--accent);
+  font-size: 18px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 30px;
+  padding: 12px 0;
+}
+
+/* ===== ANIMATIONS ===== */
+.fade-up {
+  opacity: 0;
+  transform: translateY(16px);
+  animation: fadeUp 0.7s forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 940px) {
+  nav {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .logo {
+    width: 50px;
+    height: 50px;
+  }
+}

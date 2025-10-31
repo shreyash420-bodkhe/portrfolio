@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Skills — Shreyas Bodkhe</title>
+  <meta name="description" content="Technical and programming skills of Shreyas Bodkhe — Frontend & Data Developer.">
+  <link href="about.html" rel="about">
+  <link href="skill.html" rel="skill">
+  <link href="project.html" rel="project">
+  <link href="certificate.html" rel="certificate">
+  <link href="internship.html" rel="internship">
+  <link href="contact.html" rel="contact">
+  <link href="style.css" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="wrap">
+
+    <!-- HEADER -->
+    <header>
+      <div class="brand">
+        <div class="logo">SB</div>
+        <div>
+          <h1>Shreyas Bodkhe</h1>
+          <div style="font-size:13px;color:var(--muted)">Frontend & Data Developer — BCS & B.Sc Data Science</div>
+        </div>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skill.html" style="color:var(--accent)">Skills</a>
+        <a href="project.html">Projects</a>
+        <a href="certificate.html">Certificates</a>
+        <a href="internship.html">Internships</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <!-- SKILLS SECTION -->
+    <main>
+      <section class="card fade-up">
+        <h2 style="color:var(--accent)">💡 My Technical Skills</h2>
+        <p style="margin-top:8px;color:var(--muted);font-size:15px;">
+          I’m continuously learning and expanding my knowledge in both frontend development and data science.  
+          Below are my core skills with proficiency levels:
+        </p>
+
+        <div style="margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;">
+          
+          <!-- HTML & CSS -->
+          <div class="card" style="padding:18px;">
+            <h4>HTML & CSS</h4>
+            <div style="height:10px;background:#1a1f25;border-radius:8px;overflow:hidden;">
+              <div style="height:100%;width:95%;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width 1s;"></div>
+            </div>
+            <p style="font-size:13px;color:var(--muted);margin-top:6px;">Responsive design, Flexbox, Grid, Animations</p>
+          </div>
+
+          <!-- JavaScript -->
+          <div class="card" style="padding:18px;">
+            <h4>JavaScript</h4>
+            <div style="height:10px;background:#1a1f25;border-radius:8px;overflow:hidden;">
+              <div style="height:100%;width:80%;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width 1s;"></div>
+            </div>
+            <p style="font-size:13px;color:var(--muted);margin-top:6px;">DOM, Events, Fetch API, ES6, Interactivity</p>
+          </div>
+
+          <!-- Python -->
+          <div class="card" style="padding:18px;">
+            <h4>Python</h4>
+            <div style="height:10px;background:#1a1f25;border-radius:8px;overflow:hidden;">
+              <div style="height:100%;width:85%;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width 1s;"></div>
+            </div>
+            <p style="font-size:13px;color:var(--muted);margin-top:6px;">Data Analysis, Visualization, Pandas, Matplotlib</p>
+          </div>
+
+          <!-- C / C++ -->
+          <div class="card" style="padding:18px;">
+            <h4>C / C++</h4>
+            <div style="height:10px;background:#1a1f25;border-radius:8px;overflow:hidden;">
+              <div style="height:100%;width:80%;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width 1s;"></div>
+            </div>
+            <p style="font-size:13px;color:var(--muted);margin-top:6px;">Problem Solving, Algorithms, OOP, STL</p>
+          </div>
+
+          <!-- Data Structures -->
+          <div class="card" style="padding:18px;">
+            <h4>Data Structures</h4>
+            <div style="height:10px;background:#1a1f25;border-radius:8px;overflow:hidden;">
+              <div style="height:100%;width:75%;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width 1s;"></div>
+            </div>
+            <p style="font-size:13px;color:var(--muted);margin-top:6px;">Arrays, Linked Lists, Trees, Graphs</p>
+          </div>
+
+          <!-- React -->
+          <div class="card" style="padding:18px;">
+            <h4>React (Basics)</h4>
+            <div style="height:10px;background:#1a1f25;border-radius:8px;overflow:hidden;">
+              <div style="height:100%;width:60%;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width 1s;"></div>
+            </div>
+            <p style="font-size:13px;color:var(--muted);margin-top:6px;">Components, Props, Hooks (Beginner)</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXTRA SECTION -->
+      <section class="card fade-up" style="margin-top:20px;">
+        <h3 style="color:var(--accent)">🧠 Soft Skills</h3>
+        <ul style="color:var(--muted);font-size:15px;line-height:1.6;margin-top:10px;">
+          <li>Strong Communication & Teamwork</li>
+          <li>Creative Thinking & Problem Solving</li>
+          <li>Time Management & Organization</li>
+          <li>Adaptability and Continuous Learning</li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      © 2025 Shreyas Bodkhe — Built with ❤️ using HTML & CSS
+    </footer>
+  </div>
+
+  <script>
+    // Fade-up effect for sections
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.fade-up').forEach((el, i) => {
+        el.style.animation = 'fadeUp 0.8s ease forwards';
+        el.style.animationDelay = (i * 0.1) + 's';
+      });
+    });
+  </script>
+</body>
+</html>

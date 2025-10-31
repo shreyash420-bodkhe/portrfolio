@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shreyas Bodkhe — Portfolio</title>
+  <meta name="description" content="Portfolio of Shreyas Bodkhe — Frontend & Data Developer. Projects, internships, certificates, and contact.">
+  <link href="about.html" rel="about">
+  <link href="skill.html" rel="skill">
+  <link href="project.html" rel="project">
+  <link href="certificate.html" rel="certificate">
+  <link href="internship.html" rel="internship">
+  <link href="contact.html" rel="contact">
+  <link href="style.css" rel="stylesheet">
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="wrap">
+
+    <!-- HEADER -->
+    <header>
+      <div class="brand">
+        <div class="logo">SB</div>
+        <div>
+          <h1>Shreyas Bodkhe</h1>
+          <div style="font-size:13px;color:var(--muted)">Frontend & Data Developer — BCS & B.Sc Data Science</div>
+        </div>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skill.html">Skills</a>
+        <a href="project.html">Projects</a>
+        <a href="certificate.html">Certificates</a>
+        <a href="internship.html">Internships</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <main>
+      <section class="hero card fade-up">
+        <h2 style="color:var(--accent)">Hi — I'm Shreyas 👋</h2>
+        <p>I'm a passionate <b>Frontend & Data Developer</b> currently pursuing <b>BCS</b> at DITMS and <b>B.Sc Data Science</b> at Deogiri College.  
+        I love building responsive web projects and data-driven applications using <b>HTML, CSS, JavaScript, Python, and C++</b>.</p>
+
+        <div style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap;">
+          <a class="btn btn-primary" href="projects.html">View My Projects</a>
+          <a class="btn btn-ghost" href="contact.html">Contact Me</a>
+        </div>
+
+        <div style="margin-top:20px;display:flex;gap:12px;">
+          <div class="card" style="padding:10px 16px;flex:1;text-align:center;">
+            <strong style="color:var(--accent);font-size:20px;">15+</strong>
+            <div style="color:var(--muted);font-size:13px;">Projects</div>
+          </div>
+          <div class="card" style="padding:10px 16px;flex:1;text-align:center;">
+            <strong style="color:var(--accent);font-size:20px;">5</strong>
+            <div style="color:var(--muted);font-size:13px;">Internships & Certificates</div>
+          </div>
+          <div class="card" style="padding:10px 16px;flex:1;text-align:center;">
+            <strong style="color:var(--accent);font-size:20px;">2</strong>
+            <div style="color:var(--muted);font-size:13px;">Degrees</div>
+          </div>
+        </div>
+
+        <div style="margin-top:30px;text-align:center;">
+          <img src="shreyas.jpg" alt="Shreyas Bodkhe" style="width:160px;height:160px;border-radius:20px;border:4px solid var(--accent);box-shadow:0 0 20px rgba(0,208,217,0.4);object-fit:cover;">
+          <p style="margin-top:10px;color:var(--muted);font-size:13px;">Open to collaborations & internships ✨</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      © 2025 Shreyas Bodkhe — Built with ❤️ using HTML & CSS
+    </footer>
+  </div>
+
+  <script>
+    // Simple fade-in animation for .fade-up elements
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.fade-up').forEach((el, i) => {
+        el.style.animation = 'fadeUp 0.8s ease forwards';
+        el.style.animationDelay = (i * 0.1) + 's';
+      });
+    });
+  </script>
+</body>
+</html>
